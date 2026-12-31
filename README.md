@@ -112,7 +112,7 @@
 ## 🌤️ Kolkata Weather Report (Live)
 
 <!-- WEATHER-START -->
-![icon](https://cdn.weatherapi.com/weather/64x64/day/149.png) **Kolkata**: 26.4°C, Smoky haze (Updated: 2026-12-31 09:00 UTC)
+![icon](https://cdn.weatherapi.com/weather/64x64/night/149.png) **Kolkata**: 16.7°C, Smoky haze (Updated: 2026-12-31 20:46 UTC)
 <!-- WEATHER-END -->
 
 
